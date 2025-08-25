@@ -1,0 +1,22 @@
+
+/* Auto toggled via data-theme attribute on html */
+html[data-theme='dark']{
+  color-scheme: dark;
+}
+html[data-theme='dark'] body{
+  background:#0f0d14;
+  color:#eee;
+}
+html[data-theme='dark'] .navbar,
+html[data-theme='dark'] .card,
+html[data-theme='dark'] .flip-front,
+html[data-theme='dark'] .flip-back,
+html[data-theme='dark'] footer{ 
+  background: #17131f !important;
+}
+html[data-theme='dark'] .footer-link,
+html[data-theme='dark'] .nav-link,
+html[data-theme='dark'] .nav-icon{ color:#ddd; }
+html[data-theme='dark'] .footer-link:hover,
+html[data-theme='dark'] .nav-link:hover,
+html[data-theme='dark'] .nav-icon:hover{ color: var(--secondary); }

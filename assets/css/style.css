@@ -1,0 +1,55 @@
+
+:root{
+  --primary:#473068;
+  --secondary:#D9D0E4;
+  --bs-primary:#473068;
+}
+/* Reset tweaks */
+body{font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;}
+.navbar{background:var(--secondary, #D9D0E4, .3); backdrop-filter: blur(6px);}
+.navbar .nav-link{color:var(--bs-body-color);}
+.navbar .nav-link:hover{color:var(--primary);}
+.nav-icon{color:var(--bs-body-color);}
+.nav-icon:hover{color:var(--primary);}
+.section-title{font-weight:800}
+
+/* Hero */
+.hero-section{
+  min-height:100vh;
+  background: linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.5)),
+              url('/assets/imag/bg.jpg') center/cover no-repeat;
+}
+.text-shadow{ text-shadow: 0 10px 30px rgba(0,0,0,.6); }
+
+/* Cards and hovers */
+.hover-lift{transition:transform .25s ease, box-shadow .25s ease;}
+.hover-lift:hover{transform:translateY(-4px) scale(1.01); box-shadow:0 1rem 2.5rem rgba(0,0,0,.12);}
+
+.category-card .card-img-overlay{background: linear-gradient(180deg, rgba(0,0,0,0) 20%, rgba(0,0,0,.7) 100%);}
+.category-card .card-img{height:360px; object-fit: cover; border-radius:.75rem;}
+.category-card h3{margin:0 0 .25rem 0;}
+
+/* Flip cards */
+.flip-card{perspective:1000px;}
+.flip-inner{position:relative; transform-style:preserve-3d; transition:transform 7s;}
+.flip-front,.flip-back{backface-visibility:hidden; border-radius:1rem; background:var(--bs-body-bg); box-shadow: 0 .5rem 1.25rem rgba(0,0,0,.08); min-height: 430px;}
+.flip-back{position:absolute; inset:0; transform:rotateY(180deg);}
+.flip-card:hover .flip-inner{transform:rotateY(180deg);}
+
+/* Feature cards */
+.feature-card i{color:var(--primary);}
+
+/* Footer */
+footer{background:var(--secondary, #D9D0E4, .3); backdrop-filter: blur(6px);}
+.footer-link{color:inherit; text-decoration:none;}
+.footer-link:hover{color:var(--primary);}
+.footer-icon{font-size:1.25rem; color:inherit;}
+.footer-icon:hover{color:var(--primary);}
+
+/* Buttons */
+.btn-primary{ --bs-btn-bg: var(--primary); --bs-btn-border-color: var(--primary); --bs-btn-hover-bg: #372553; --bs-btn-hover-border-color: #372553; }
+.btn-outline-primary{ --bs-btn-color: var(--primary); --bs-btn-border-color: var(--primary); --bs-btn-hover-bg: var(--primary); --bs-btn-hover-border-color: var(--primary); }
+
+/* Table tweaks */
+table img{width:70px; height:70px; object-fit:cover; border-radius:.5rem;}
+.cart-count-badge{font-size:.65rem; padding:.25rem .35rem;}
